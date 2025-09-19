@@ -1,0 +1,41 @@
+/* css = > cascading style sheet */
+/* 3 ways to apply css 
+
+1)inline css => style is written inside html tag,(exmple: <p style="colo:red;fontstyle:200px">this is my para </p>
+2)internal css => styl is written inside the <style> tag in the head tag ,(exmple:
+3) extrnal => style is written in seperate css file and linked using link tag in html
+) */
+/* check in first. html for these */
+p{
+    background-color: chocolate;
+}
+h1{
+    color: blue;
+}
+body{
+    background-color: skyblue;
+}
+/* selector tag we give => what we want to style
+    popertyy=> what we want to change
+    value=> the setting we give */
+    /* selector{ 
+        property:value;
+    } */
+
+    /* types of selectors: 
+    1)element selector => if many h1 tags and there we give blue color it will get applied for everything when we want to change this we use xt tag
+    2)class selectorr => to overcome element tag
+    3)id selector => 
+     */
+     .welcome{
+        color: blueviolet;
+        text-align: center;
+        background-color: blanchedalmond;
+     }
+
+     #second{
+        color: brown;
+     }
+
+     /* id="idname"
+     class="classname" */

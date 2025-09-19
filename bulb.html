@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="mainBody">
+    <h1 id="heading"> Original Heading</h1>
+    <button onclick="change()">change</buttononclick>
+    <button onclick="undo()">undo</button>
+    <button onclick="bgcolor()">Change Background</button>
+    <script>
+       function change(){
+        let title=document.getElementById("heading");
+        title.innerHTML="Changed Text"
+        title.style.color="blue"
+       }
+       function undo(){
+        let title=document.getElementById("heading");
+
+        title.innerHTML="Original Heding"
+        title.style.color="red"
+
+       }
+       function bgcolor(){
+        document.body.style.
+       }
+        </script>
+</body>
+</html>

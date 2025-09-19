@@ -1,0 +1,34 @@
+<!-- document object model
+document => your webpage/HTML file
+object => the browser represents everything as objcts
+model =>its a tree like structure showing how elemnt are related
+eg: tv setup -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Bulb ON/OFF Examplle</h2>
+    <!-- Bulb image -->
+     <img id="bulb" src="bulboff.jpg" alt="Bulb" width="150">
+
+     <br><br>
+     <!-- buttons -->
+      <button onclick="bulbOn()">Turn ON</button>"
+      <button onclick="bulbOff()">Turn OFF</button>"
+
+      <script>
+        //function to turn on the bulb
+        function bulbOn(){
+            document.getElementById("bulb").src="bulbon.jpg";
+        }
+        //functio to turn off the bulb
+        function bulbOff(){
+            document.getElementById(bulb).src="bulboff.jpg";
+        }
+      </script>
+</body>
+</html>

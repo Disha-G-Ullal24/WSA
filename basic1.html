@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1{
+            background-color: chartreuse;
+        }
+    </style>
+</head>
+<body>
+    <h1>Loops :</h1>
+    <script>
+        //for loop
+        //with hello string want to display 1 to 5
+        for(let i=1;i<=5;i++){
+            document.writeln("Hello " + i + "<br>")
+        }
+        // while loop:keeps running until th condton bcmes false
+        // prompt is a pop upp/dialogue box
+        // let password=prompt("Enter password:")
+        // while(password!=="1234")
+        // {
+        //     password=prompt("wrong password")
+        // }
+        // document.writeln("correct password")
+        // for loop above one writing in while loop also possible
+        let count=1
+        while(count<=5){
+            document.writeln("hello " +count + "<br>")
+            count++
+        }
+        // do-while:no matter wht the condition is it shd display once
+        let num=6;
+        do{
+            document.writeln("Number is "+num);
+            num++;
+        }while(num<=5)
+        // if you know hw mny times loop will repeat -> for loop
+        // want to repeat untill code is true or false ,but dont knw the count -> while loop
+        // want code to be executed atleast once,even if condition is false -> do-while loop
+        // for loop = fixed count
+        //nested loop:loop inside loop
+        // outer loop =>rows
+        for(let m=1;m<=3;m++)
+        // inner loop
+    {
+        for(j=1;j<=3;j++)
+    {
+        document.writeln(m  + " * " + j + " = " + (m*j) + "<br>")
+    }
+    } 
+    // function:
+    function greet(name)
+    {
+        document.writeln("Hello ", name);
+    }
+    greet("Max") 
+    greet("Jhon")
+    // use return:snds back the value
+    function square(value){ //-------------------------2
+        let s=value*value //2*2-----------------3
+        return s; //--------------------------------------4
+    } 
+    let result=square(2) //----------------------------1
+    document.writeln(result)
+    </script>
+</body>
+</html>
